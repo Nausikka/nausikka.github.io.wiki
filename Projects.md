@@ -1,4 +1,4 @@
-1. at Repositive - user research, user experience, user interface, brainstorming
+### 1. at Repositive - _user research, user experience, user interface, brainstorming_
 **Background** - designing a web application to help researchers with finding human Genomic data for their research.
 **Problem** - researchers in life science are struggling with finding genomic data sets for their research. Often genomic data can be reused but the inconsistency of the data format is causing issues with discover ability.
 
@@ -10,7 +10,7 @@
 **Usability testings** - approach and findings
 **Iteration process**
 
-2. Disruption Feed - brainstorming, web dev, winning team for 
+### 2. Disruption Feed - _brainstorming, web dev,_ winning team for 
 http://www.passengertransport.co.uk/2015/12/digital-disruption-tool-wins-hacktrain-event/
 http://www.railtechnologymagazine.com/Rail-News/hacktrain-winner-handed-25000-to-tackle-rail-disruption#
 **Background** - The winning group devised a solution to rail travelling by restructuring existing information about disruption to make it machine readable and analysable. Applying their structure to industry disruption information will allow developers to build better tools for customers to negotiate disruption.
@@ -18,15 +18,15 @@ http://www.railtechnologymagazine.com/Rail-News/hacktrain-winner-handed-25000-to
 Their solution also includes a basic prototype visualisation tool (route map) that displays the areas affected by disruption based on the output from data produced using the new system. The map itself was not “aesthetically strong”, but the underlying technical solution to link the data feed into the visual output was fully functional.
 **Problem** - 
 
-3. Rummble Labs -
+### 3. Rummble Labs -
 
 
-4. ReviewMe - widget for displaying the reviews from different sources. LIVE NOW
-- DESIGN, front end
+### 4. ReviewMe - _UI design, front end, brainstorming_
+Background - widget for displaying the reviews from different sources. LIVE NOW 
 Problem - wix is web builder used mainly by small businesses to sipmly maintain their websites. Reviews and recommendations from customers is often lead for people whether they would like to use the service.
 Challenge - design a widget which would be easy to integrate with your wix site. The design should be quite generic and universal so it would fit on any style of a website.
 
-5. Usporne drevodomy
+### 5. Usporne drevodomy
 
 
 
