@@ -1,5 +1,5 @@
-Hackathons
-FoodComputer
-Hiking
-Zero-waste
-Traveling
+* Hackathons
+* FoodComputer
+* Hiking
+* Zero-waste
+* Traveling
