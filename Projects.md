@@ -48,8 +48,10 @@ Challenge - design a widget which would be easy to integrate with your wix site.
 
 Visual design
 
-### 5. Usporne drevodomy - _UI design, front-end dev,Branding, LogoDesign_
+### 6. Usporne drevodomy - _UI design, front-end dev,Branding, LogoDesign_
 
+
+### 7. Carlucio's survey - _visual design_
 
 
 
