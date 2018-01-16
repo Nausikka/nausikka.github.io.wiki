@@ -1,5 +1,4 @@
 * Hackathons
 * FoodComputer
-* Hiking
-* Zero-waste
-* Traveling
+* Pistoia Aliance contribution
+* UXintheCity Manchester - talk about user council
