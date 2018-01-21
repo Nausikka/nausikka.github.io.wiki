@@ -1,19 +1,19 @@
 ### Overview: 
 
-## **Problem**
+### Problem
 
-## **Solution**
+### Solution
 ----------------------------------
-## **Process**
+## Process
 
-### **Research**
-### **Personas**
-### **Use cases**
+### Research: Something about the research
+### Personas
+### Use cases
 
 **Methods**
 **Findings**
 
-### **Design**
+**Design**
 **Sketching**
 **Prototype**
 
