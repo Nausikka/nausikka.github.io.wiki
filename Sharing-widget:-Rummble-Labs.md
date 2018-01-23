@@ -1,6 +1,10 @@
+About company: RummbleLabs is a statup focused on social data processing.
+
+The widget (images)
+
 ### Overview: 
 
-### Problem
+### Problem: Main restrains - generic UI to simple customise for different clients.
 
 ### Solution
 ----------------------------------
