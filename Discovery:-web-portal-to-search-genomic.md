@@ -18,7 +18,7 @@
 
 **Sketching**
 
-**Prototype
+**Prototype**
 
 **Testings** - approach and findings
 
