@@ -6,20 +6,20 @@
 **Personas** - biological questions, data analysis questions, data landscape overview.
 **Interviews**
 **Surveys**
-### **Designs** - pictures
+**Designs** - pictures
 **User Journeys** - add pics
 **User stories/Use cases** - exapmles
 **Sketching**
-### **Prototype
-### **Testings** - approach and findings
+**Prototype
+**Testings** - approach and findings
 
 
 ### 5. Home Ward - _UI design, front-end dev,_
 
-Problem - helping patients with cancer
-Research - talking to the guy with cancer
-Solution
-Prototype
+**Problem** - helping patients with cancer
+**Research** - talking to the guy with cancer
+**Solution**
+**Prototype**
 
 
 ### 2. Disruption Feed - _brainstorming and user research, web dev,_ winning team for 
