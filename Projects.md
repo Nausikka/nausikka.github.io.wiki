@@ -1,5 +1,5 @@
 ### 1. at Repositive - _user research, user experience, user interface, brainstorming_
-**Overview**
+Repositive is a web platform helping researchers to find human genomic data for their research.
 
 ### 2. Disruption Feed - _brainstorming and user research, web dev,_ winning team for 
 
