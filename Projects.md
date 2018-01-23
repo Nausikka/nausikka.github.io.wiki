@@ -8,21 +8,11 @@
 
 
 ### 2. Disruption Feed - _brainstorming and user research, web dev,_ winning team for 
-http://www.passengertransport.co.uk/2015/12/digital-disruption-tool-wins-hacktrain-event/
-http://www.railtechnologymagazine.com/Rail-News/hacktrain-winner-handed-25000-to-tackle-rail-disruption#
-**Background** - The winning group devised a solution to rail travelling by restructuring existing information about disruption to make it machine readable and analysable. Applying their structure to industry disruption information will allow developers to build better tools for customers to negotiate disruption.
-
-Their solution also includes a basic prototype visualisation tool (route map) that displays the areas affected by disruption based on the output from data produced using the new system. The map itself was not “aesthetically strong”, but the underlying technical solution to link the data feed into the visual output was fully functional.
-**Problem** - 
-
-### 3. Rummble Labs - _UI design, frontend dev_, graphic design - sharing widget to make sharing with your friends more relevant. 
-
-About company: RummbleLabs is a statup focused on social data processing. 
-
-The widget (images)
 
 
-Main restrains - generic UI to simple customise for different clients.  
+
+### 3. Rummble Labs - _UI design, frontend dev_, graphic design
+  
 
 
 ### 4. ReviewMe - _UI design, frontend, brainstorming_
