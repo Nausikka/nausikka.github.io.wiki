@@ -4,7 +4,8 @@ The widget (images)
 
 ### Overview: 
 
-### Problem: Main restrains - generic UI to simple customise for different clients.
+### Problem:
+Main restrains  generic UI to simple customise for different clients.
 
 ### Solution
 ----------------------------------
