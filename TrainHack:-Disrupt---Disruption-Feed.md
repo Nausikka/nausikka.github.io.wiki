@@ -12,15 +12,17 @@ Their solution also includes a basic prototype visualisation tool (route map) th
 ## Process
 
 ### Research: Something about the research
-### Personas
-### Use cases
 
-**Methods**
-**Findings**
+- **Personas**
+- **Use cases**
+
+- **Methods**
+- **Findings**
 
 **Design**
-**Sketching**
-**Prototype**
+* **Sketching**
+* **Prototype**
 
-### **Evaluation**
-**Usability testing**
+**Evaluation**
+* **Usability testing**
+* **Findings**
